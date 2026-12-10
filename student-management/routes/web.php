@@ -1,7 +1,16 @@
 <?php
-
 use Illuminate\Support\Facades\Route;
-
-Route::get('/', function () {
-    return view('welcome');
-});
+use App\Http\Controllers\PageController;
+use App\Http\Controllers\StudentController;
+// Home
+Route::get('/', [PageController::class, 'home'])
+->name('home');
+// Students
+Route::get('/students', [StudentController::class, 'index'])
+->name('students.index');
+// About
+Route::get('/about', [PageController::class, 'about'])
+->name('about');
+// Contact
+Route::get('/contact', [PageController::class, 'contact'])
+->name('contact');
