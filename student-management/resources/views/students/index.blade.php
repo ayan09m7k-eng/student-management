@@ -12,10 +12,11 @@ Student Records
 View and manage registered students.
 </p>
 </div>
-<button class="btn btn-primary" disabled>
+<a href="{{ route('students.create') }}"
+class="btn btn-primary">
 <i class="bi bi-plus-lg me-2"></i>
 Add Student
-</button>
+</a>
 </div>
 <!-- Statistics -->
 <div class="row g-3 mb-4">
