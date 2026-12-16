@@ -27,9 +27,5 @@
                 </a>
             </li>
         </ul>
-
-        HTML
-
-        PHP
     </div>
 </header>

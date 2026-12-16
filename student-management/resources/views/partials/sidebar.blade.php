@@ -16,6 +16,13 @@ class="{{ request()->routeIs('students.*') ? 'active' : '' }}">
 <i class="bi bi-people me-2"></i>
 Students
 </a>
+
+<a href="{{ route('teachers.index') }}"
+class="{{ request()->routeIs('teachers.*') ? 'active' : '' }}">
+<i class="bi bi-people me-2"></i>
+Teachers
+</a>
+
 <div class="sidebar-label mt-3">
 INFORMATION
 </div>
@@ -34,9 +41,6 @@ Contact
 SYSTEM
 </div>
 
-None
-
-HTML
 <a href="#">
 <i class="bi bi-gear me-2"></i>
 Settings
